@@ -148,14 +148,14 @@ namespace Vectrix {
 #define VC_TRACE(...)   ::Vectrix::Log::getClientLogger()->trace(__VA_ARGS__)
 #else
 /// @cond INTERNAL
-#define VC_CORE_CRITICAL(...)
-#define VC_CORE_ERROR(...)
+#define VC_CORE_CRITICAL(...)  do { abort(); } while (0)
+#define VC_CORE_ERROR(...)  do { abort(); } while (0)
 #define VC_CORE_ERROR_NO_EXIT(...)
 #define VC_CORE_WARN(...)
 #define VC_CORE_INFO(...)
 #define VC_CORE_TRACE(...)
-#define VC_CRITICAL(...)
-#define VC_ERROR(...)
+#define VC_CRITICAL(...)  do { abort(); } while (0)
+#define VC_ERROR(...)  do { abort(); } while (0)
 #define VC_ERROR_NO_EXIT(...)
 #define VC_WARN(...)
 #define VC_INFO(...)
